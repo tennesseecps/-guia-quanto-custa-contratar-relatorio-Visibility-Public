@@ -1,0 +1,56 @@
+{
+  "original": "784463932d29e6be5b2a99865e975cac3dd2457f",
+  "proposed": "d64f9bdd3a99b5e6e24c0c426583459478184124",
+  "stages": [
+    {
+      "n": "01",
+      "sha": "faeddf4ebc86e37a506344efc298730f89f5f636",
+      "title": "Publicação automática"
+    },
+    {
+      "n": "03",
+      "sha": "7409b419e0b75fcd24c8f8670a364e50c3e858a9",
+      "title": "Controles de leitura em um único lugar"
+    },
+    {
+      "n": "04",
+      "sha": "e561de8e3ee6808b877f5e03e2691f1aacd14d54",
+      "title": "Organização dos estilos gerais"
+    },
+    {
+      "n": "05",
+      "sha": "fd752e5941e7c282667153e06a85872bdf7f99f1",
+      "title": "Infográficos mais fáceis de manter"
+    },
+    {
+      "n": "06",
+      "sha": "f832b61d2a43a52d04d58ef34a03e85fe8b88725",
+      "title": "Leitura no celular e acessibilidade"
+    },
+    {
+      "n": "07",
+      "sha": "25006ccc2ab668986b8a84d0580684a49f163251",
+      "title": "Página inicial orientada às tarefas"
+    },
+    {
+      "n": "08",
+      "sha": "eb3b3875a19a278a725234b67aaf10a210f9e069",
+      "title": "Sumário de cada capítulo"
+    },
+    {
+      "n": "09",
+      "sha": "8ab8b1ef923a8bb0bf03ae21b33613d719b59fde",
+      "title": "Blocos de destaque consistentes"
+    },
+    {
+      "n": "10",
+      "sha": "e8f44acaed1a6a3a85250bad512b78d88e7ede8e",
+      "title": "Central de materiais de apoio"
+    },
+    {
+      "n": "11",
+      "sha": "d64f9bdd3a99b5e6e24c0c426583459478184124",
+      "title": "Identidade visual inspirada no Gov.br"
+    }
+  ]
+}

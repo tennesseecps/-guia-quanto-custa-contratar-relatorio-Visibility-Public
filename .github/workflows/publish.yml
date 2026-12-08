@@ -1,0 +1,50 @@
+name: Publish evolution report
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: report-pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install rendering tools
+        run: |
+          python -m pip install mkdocs pymdown-extensions playwright
+          python -m mkdocs --version
+          python -m playwright install --with-deps chromium
+      - name: Generate pinned visual evidence
+        continue-on-error: true
+        run: python scripts/capture.py
+      - name: Check report files
+        run: |
+          test -s site/index.html
+          test -s site/styles.css
+          test -s site/report.js
+          python -m json.tool scripts/captures.json > /dev/null
+          python -m json.tool revisions.json > /dev/null
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
